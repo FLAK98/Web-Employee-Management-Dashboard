@@ -1,0 +1,186 @@
+:root {
+  --bg: #0f172a;
+  --card-bg: #1e293b;
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --danger: #ef4444;
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+  --border: #334155;
+  --input-bg: #0f172a;
+  --hover-bg: #334155;
+}
+
+* { 
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+  font-family: system-ui, -apple-system, sans-serif; 
+}
+
+body { 
+  background-color: var(--bg); 
+  color: var(--text); 
+  padding: 20px; 
+}
+
+.container { 
+  max-width: 1100px; 
+  margin: 0 auto; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 20px; 
+}
+
+header { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+}
+
+h1 { 
+  font-size: 1.5rem; 
+  font-weight: 700; 
+}
+
+
+.dashboard-grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+  gap: 20px; 
+}
+
+.card { 
+  background: var(--card-bg); 
+  padding: 20px; 
+  border-radius: 8px; 
+  border: 1px solid var(--border); 
+}
+
+.kpi-container { 
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 15px; 
+  margin-bottom: 20px; 
+}
+
+.kpi-card { 
+  background: var(--card-bg); 
+  padding: 15px; 
+  border-radius: 8px; 
+  border: 1px solid var(--border); 
+  text-align: center; 
+}
+
+.kpi-card h3 { 
+  font-size: 0.85rem; 
+  color: var(--text-muted); 
+  text-transform: uppercase; 
+}
+
+.kpi-card p { 
+  font-size: 1.5rem; 
+  font-weight: bold; 
+  margin-top: 5px; 
+}
+
+
+.controls { 
+  display: flex; 
+  justify-content: space-between; 
+  gap: 10px; 
+  margin-bottom: 15px; 
+}
+
+input, select, button { 
+  padding: 8px 12px; 
+  border: 1px solid var(--border); 
+  border-radius: 6px; 
+  font-size: 0.9rem; 
+  background-color: var(--input-bg);
+  color: var(--text);
+}
+
+input:focus, select:focus { 
+  outline: 2px solid var(--primary); 
+}
+
+button { 
+  background: var(--primary); 
+  color: #ffffff; 
+  border: none; 
+  cursor: pointer; 
+}
+
+button:hover { 
+  background: var(--primary-hover); 
+}
+
+button.danger { 
+  background: var(--danger); 
+}
+
+button.danger:hover { 
+  background: #dc2626; 
+}
+
+button.secondary { 
+  background: #475569; 
+  color: #ffffff;
+}
+
+button.secondary:hover { 
+  background: #334155; 
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+
+.form-grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); 
+  gap: 10px; 
+  margin-bottom: 15px; 
+}
+
+
+.table-container { 
+  overflow-x: auto; 
+}
+
+table { 
+  width: 100%; 
+  border-collapse: collapse; 
+  text-align: left; 
+}
+
+th, td { 
+  padding: 12px; 
+  border-bottom: 1px solid var(--border); 
+}
+
+th { 
+  background: #0f172a; 
+  color: var(--text-muted);
+  font-weight: 600; 
+}
+
+tr:hover { 
+  background: var(--hover-bg); 
+}
+
+
+.pagination { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  margin-top: 15px; 
+}
+
+.pagination-btns { 
+  display: flex; 
+  gap: 5px; 
+}
