@@ -1,6 +1,6 @@
 const { useState, useEffect, useRef } = React;
 
-// Initial Mock Data with Hours Worked
+
 const INITIAL_EMPLOYEES = [
   { id: 1, name: "Alice Johnson", role: "Developer", dept: "Engineering", salary: 85000, hours: 42 },
   { id: 2, name: "Bob Smith", role: "Designer", dept: "Design", salary: 72000, hours: 38 },
@@ -52,7 +52,7 @@ function Dashboard() {
     setFormData(emp);
   };
 
-  // Delete Employee (CRUD)
+  // Delete Employee 
   const handleDelete = (id) => {
     setEmployees(employees.filter(emp => emp.id !== id));
   };
@@ -64,11 +64,11 @@ function Dashboard() {
     emp.dept.toLowerCase().includes(search.toLowerCase())
   );
 
-  // Pagination Logic
+  
   const totalPages = Math.ceil(filteredEmployees.length / itemsPerPage) || 1;
   const paginatedEmployees = filteredEmployees.slice((currentPage - 1) * itemsPerPage, currentPage * itemsPerPage);
 
-  // Render Bar Chart for Hours Worked
+  
   useEffect(() => {
     if (chartInstance.current) {
       chartInstance.current.destroy();
